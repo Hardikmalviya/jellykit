@@ -84,13 +84,24 @@ function about(){main.innerHTML=`<div class="wrap page"><h1>About Jellykit</h1><
   <dl class="facts">${[['Tools','552'],['Price','Free, with no paid plan'],['Account','Not needed'],['Where files go','Nowhere'],['Languages','25'],['Official site',`<a class="lnk" href="${SITE}/">jellykit.site</a>`],['Contact',`<a class="lnk" href="${SITE}/contact/">Contact page</a>`],['Redesigned by','<a class="lnk" href="https://x.com/coleHardik">Hardik Malviya</a>']].map(([a,b])=>`<div><dt>${a}</dt><dd>${b}</dd></div>`).join('')}</dl></div></div>`}
 
 /* routing: plain #names only */
-let page='';
-function route(){
-  const h=decodeURIComponent(location.hash.slice(1))||'home',sec=['privacy','faq','kits','sponsors','home'].includes(h);closeMenu();$$('dialog[open]').forEach(d=>d.close());if(h==='main')return;
+let page='',shown='';
+/* tabs glide to their section. The target is read again every frame, and any wheel, touch or key hands control back. */
+const SEC=['privacy','faq','kits','sponsors','home'];let gl=0;
+function glideTo(id,near){cancelAnimationFrame(gl);const el=id==='home'?null:$('#'+id),goal=()=>{if(!el)return 0;const pad=parseFloat(getComputedStyle(document.documentElement).scrollPaddingTop)||0,mar=parseFloat(getComputedStyle(el).scrollMarginTop)||0;return Math.max(0,Math.min(document.documentElement.scrollHeight-innerHeight,el.getBoundingClientRect().top+scrollY-pad-mar))};
+  const end=()=>{if(el){el.tabIndex=-1;el.style.outline='none';el.focus({preventScroll:true})}};
+  if(calm()){scrollTo({top:goal(),behavior:'instant'});return end()}
+  if(near)scrollTo({top:Math.max(0,goal()-700),behavior:'instant'});
+  const from=scrollY,dist=Math.abs(goal()-from);if(dist<2)return end();const ms=Math.min(1450,620+dist*.16),ev=['wheel','touchstart','keydown','pointerdown'];let t=0,was=0;
+  const stop=()=>{cancelAnimationFrame(gl);ev.forEach(e=>removeEventListener(e,stop))};ev.forEach(e=>addEventListener(e,stop,{passive:true}));
+  const step=now=>{t+=was?Math.min(34,now-was):0;was=now;const p=Math.min(1,t/ms),k=p<.5?4*p**3:1-(-2*p+2)**3/2;scrollTo({top:from+(goal()-from)*k,behavior:'instant'});if(p<1)gl=requestAnimationFrame(step);else{stop();end()}};gl=requestAnimationFrame(step)}
+document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(!a||e.defaultPrevented||e.button||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;const h=a.getAttribute('href').slice(1);if(!SEC.includes(h))return;e.preventDefault();const away=page!=='home';if(location.hash.slice(1)!==h)history.pushState(null,'','#'+h);if(away)route(true);else closeMenu();glideTo(h,away&&h!=='home')});
+function route(soft){soft=soft===true;
+  const h=decodeURIComponent(location.hash.slice(1))||'home',sec=SEC.includes(h);closeMenu();$$('dialog[open]').forEach(d=>d.close());if(h==='main')return;
   const next=sec?'home':h;main.onclick=null;
   if(next!==page||!sec){page=next;if(sec)home();else if(h==='about')about();else if(LIVE[h])toolPage(h);else if(h==='tools'||h.startsWith('tools-'))directory(h.slice(6));else{page='home';home()}
     $$('.rv').forEach(e=>seen.observe(e));$$('.hov',main).forEach(glide);if(main.dataset.b)main.focus({preventScroll:true});main.dataset.b=1;scrollTo(0,0);if(h==='tools'&&matchMedia('(hover:hover)').matches)$('#dq')?.focus({preventScroll:true})}
-  if(sec)h==='home'?scrollTo({top:0,behavior:'auto'}):$('#'+h).scrollIntoView();
+  if(shown&&!calm()&&next!==shown){(sec?main:$('.page',main)||main).animate?.(sec?[{opacity:0},{opacity:1}]:[{opacity:0,transform:'translateY(14px)'},{opacity:1,transform:'none'}],{duration:sec?300:420,easing:'cubic-bezier(.16,1,.3,1)'})}shown=next;
+  if(sec&&!soft)h==='home'?scrollTo({top:0,behavior:'auto'}):$('#'+h).scrollIntoView();
 }
 addEventListener('hashchange',route);
 
@@ -129,7 +140,7 @@ addEventListener('paste',e=>{const f=e.clipboardData?.files?.[0];if(f){e.prevent
 
 document.addEventListener('click',e=>{const t=e.target,a=t.closest('a[data-t]'),f=t.closest('[data-fav]'),d=t.closest('[data-demo]');
   if(a)visit(a.dataset.t);if(t.closest('[data-pick]'))pick('',received);if(t.closest('[data-search]'))palette(e.detail>0);if(d)demo(d.dataset.demo);
-  const same=t.closest('a[href^="#"]');if(same&&same.hash===location.hash&&same.hash!=='#main'){e.preventDefault();route()}
+  const same=t.closest('a[href^="#"]');if(same&&!e.defaultPrevented&&same.hash===location.hash&&same.hash!=='#main'){e.preventDefault();route()}
   if(f){const s=f.dataset.fav,on=!favs.includes(s);favs=on?[s,...favs]:favs.filter(x=>x!==s);store('favs',favs);f.classList.toggle('on',on);f.setAttribute('aria-pressed',on);$('use',f).setAttribute('href','#i-star'+(on?'':'-o'));toast(on?'Added to favorites':'Removed from favorites')}});
 
 $('#foot').innerHTML=(()=>{const col=(h,l)=>`<div><h3>${h}</h3><ul>${l.map(([n,u])=>`<li><a href="${u}">${n}</a></li>`).join('')}</ul></div>`,c=Object.entries(CATS).map(([k,v])=>[v[0],'#tools-'+k]);return`<div class="fg"><div><a class="logo" href="#home" aria-label="Jellykit home">${$('.logo').innerHTML}</a></div>${col('Tools',c.slice(0,6))}${col('More tools',c.slice(6))}${col('Popular',TOP.slice(0,6).map(s=>[BY[s].name,href(BY[s])]))}${col('Jellykit',[['About','#about'],['Sponsors','#sponsors'],['Privacy',SITE+'/privacy/'],['Blog',SITE+'/blog/'],['Contact',SITE+'/contact/'],['Settings',SITE+'/settings/'],['Terms',SITE+'/terms/']])}</div><p class="fb"><span>Redesign made by <a class="lnk" href="https://x.com/coleHardik">Hardik Malviya</a></span><a class="lnk" href="mailto:hardikmalviy@gmail.com">hardikmalviy@gmail.com</a><a class="lnk" href="https://buymeacoffee.com/colehardik">Buy me a coffee</a><span>Original Jellykit by <a class="lnk" href="https://x.com/AbhinavXJ">Abhinav Jha</a></span></p>`})();
