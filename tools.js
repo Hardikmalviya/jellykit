@@ -2,7 +2,7 @@
 const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const ic=(n,style='')=>`<svg class="ic"${style?` style="${style}"`:''} aria-hidden="true"><use href="#i-${n}"/></svg>`;
-const kb=b=>b<1000?b+' B':b<1e6?(b/1e3).toFixed(b<1e4?1:0)+' KB':(b/1e6).toFixed(1)+' MB';
+const kb=b=>b<1000?Math.round(b)+' B':b<1e6?(b/1e3).toFixed(b<1e4?1:0)+' KB':(b/1e6).toFixed(1)+' MB';
 const calm=()=>matchMedia('(prefers-reduced-motion: reduce)').matches;
 function toast(msg){const box=$('#toasts'),t=document.createElement('div');t.className='toast';t.innerHTML=ic('check')+esc(msg);box.append(t);
   const order=()=>[...box.children].filter(x=>!x.classList.contains('bye')).reverse().forEach((x,i)=>{x.style.setProperty('--n',i);x.style.opacity=i>2?0:1;x.style.zIndex=9-i});order();

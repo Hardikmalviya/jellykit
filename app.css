@@ -988,3 +988,4 @@ button.kbig{display:grid;gap:4px;width:calc(100% + 24px);text-align:left;margin:
 .hg-l .hit{background:#dff1e4!important}
 @media(max-width:760px){.hg-o{grid-template-columns:1fr}.hg-l button{display:grid!important;gap:2px;justify-items:start}.hg-l b{text-align:left!important}}
 .hg-l span{white-space:nowrap}
+.tool input[type=number]{appearance:textfield;-moz-appearance:textfield}.tool input[type=number]::-webkit-inner-spin-button,.tool input[type=number]::-webkit-outer-spin-button{-webkit-appearance:none;margin:0}
