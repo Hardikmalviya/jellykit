@@ -1,0 +1,1015 @@
+application/andrew-inset|ez||i
+application/appinstaller|appinstaller||
+application/applixware|aw||a
+application/appx|appx||
+application/appxbundle|appxbundle||
+application/atom+xml|atom|z|i
+application/atomcat+xml|atomcat|z|i
+application/atomdeleted+xml|atomdeleted|z|i
+application/atomsvc+xml|atomsvc|z|i
+application/atsc-dwd+xml|dwd|z|i
+application/atsc-held+xml|held|z|i
+application/atsc-rsat+xml|rsat|z|i
+application/automationml-aml+xml|aml|z|i
+application/automationml-amlx+zip|amlx||i
+application/bdoc|bdoc||
+application/calendar+xml|xcs|z|i
+application/ccxml+xml|ccxml|z|i
+application/cdfx+xml|cdfx|z|i
+application/cdmi-capability|cdmia||i
+application/cdmi-container|cdmic||i
+application/cdmi-domain|cdmid||i
+application/cdmi-object|cdmio||i
+application/cdmi-queue|cdmiq||i
+application/cpl+xml|cpl|z|i
+application/cu-seeme|cu||a
+application/cwl|cwl||i
+application/dash+xml|mpd|z|i
+application/dash-patch+xml|mpp|z|i
+application/davmount+xml|davmount|z|i
+application/dicom|dcm||i
+application/docbook+xml|dbk|z|a
+application/dssc+der|dssc||i
+application/dssc+xml|xdssc|z|i
+application/ecmascript|ecma|z|a
+application/emma+xml|emma|z|i
+application/emotionml+xml|emotionml|z|i
+application/epub+zip|epub||i
+application/exi|exi||i
+application/express|exp||i
+application/fdf|fdf||i
+application/fdt+xml|fdt|z|i
+application/font-tdpfr|pfr||i
+application/geo+json|geojson|z|i
+application/gml+xml|gml|z|i
+application/gpx+xml|gpx|z|a
+application/gxf|gxf||a
+application/gzip|gz||i
+application/hjson|hjson||
+application/hyperstudio|stk||i
+application/inkml+xml|ink inkml|z|i
+application/ipfix|ipfix||i
+application/its+xml|its|z|i
+application/java-archive|jar war ear||i
+application/java-serialized-object|ser||a
+application/java-vm|class||a
+application/javascript|js|z|a
+application/json|json map|z|i
+application/json5|json5||
+application/jsonml+json|jsonml|z|a
+application/ld+json|jsonld|z|i
+application/lgr+xml|lgr|z|i
+application/lost+xml|lostxml|z|i
+application/mac-binhex40|hqx||i
+application/mac-compactpro|cpt||a
+application/mads+xml|mads|z|i
+application/manifest+json|webmanifest|z|i
+application/marc|mrc||i
+application/marcxml+xml|mrcx|z|i
+application/mathematica|ma nb mb||i
+application/mathml+xml|mathml|z|i
+application/mbox|mbox||i
+application/media-policy-dataset+xml|mpf|z|i
+application/mediaservercontrol+xml|mscml|z|i
+application/metalink+xml|metalink|z|a
+application/metalink4+xml|meta4|z|i
+application/mets+xml|mets|z|i
+application/mmt-aei+xml|maei|z|i
+application/mmt-usd+xml|musd|z|i
+application/mods+xml|mods|z|i
+application/mp21|m21 mp21||i
+application/mp4|mp4 mpg4 mp4s m4p||i
+application/msix|msix||
+application/msixbundle|msixbundle||
+application/msword|doc dot||i
+application/mxf|mxf||i
+application/n-quads|nq||i
+application/n-triples|nt||i
+application/node|cjs||i
+application/octet-stream|bin dms lrf mar so dist distz pkg bpk dump elc deploy exe dll deb dmg iso img msi msp msm buffer|z|i
+application/oda|oda||i
+application/oebps-package+xml|opf|z|i
+application/ogg|ogx||i
+application/omdoc+xml|omdoc|z|a
+application/onenote|onetoc onetoc2 onetmp onepkg one onea||a
+application/oxps|oxps||i
+application/p2p-overlay+xml|relo|z|i
+application/patch-ops-error+xml|xer|z|i
+application/pdf|pdf||i
+application/pgp-encrypted|pgp||i
+application/pgp-keys|asc||i
+application/pgp-signature|sig asc||i
+application/pics-rules|prf||a
+application/pkcs10|p10||i
+application/pkcs7-mime|p7m p7c||i
+application/pkcs7-signature|p7s||i
+application/pkcs8|p8||i
+application/pkix-attr-cert|ac||i
+application/pkix-cert|cer||i
+application/pkix-crl|crl||i
+application/pkix-pkipath|pkipath||i
+application/pkixcmp|pki||i
+application/pls+xml|pls|z|i
+application/postscript|ai eps ps|z|i
+application/provenance+xml|provx|z|i
+application/prs.cww|cww||i
+application/prs.xsf+xml|xsf|z|i
+application/pskc+xml|pskcxml|z|i
+application/raml+yaml|raml|z|
+application/rdf+xml|rdf owl|z|i
+application/reginfo+xml|rif|z|i
+application/relax-ng-compact-syntax|rnc||i
+application/resource-lists+xml|rl|z|i
+application/resource-lists-diff+xml|rld|z|i
+application/rls-services+xml|rs|z|i
+application/route-apd+xml|rapd|z|i
+application/route-s-tsid+xml|sls|z|i
+application/route-usd+xml|rusd|z|i
+application/rpki-ghostbusters|gbr||i
+application/rpki-manifest|mft||i
+application/rpki-roa|roa||i
+application/rsd+xml|rsd|z|a
+application/rss+xml|rss|z|a
+application/rtf|rtf|z|i
+application/sbml+xml|sbml|z|i
+application/scvp-cv-request|scq||i
+application/scvp-cv-response|scs||i
+application/scvp-vp-request|spq||i
+application/scvp-vp-response|spp||i
+application/sdp|sdp||i
+application/senml+xml|senmlx|z|i
+application/sensml+xml|sensmlx|z|i
+application/set-payment-initiation|setpay||i
+application/set-registration-initiation|setreg||i
+application/shf+xml|shf|z|i
+application/sieve|siv sieve||i
+application/smil+xml|smi smil|z|i
+application/sparql-query|rq||i
+application/sparql-results+xml|srx|z|i
+application/sql|sql||i
+application/srgs|gram||i
+application/srgs+xml|grxml|z|i
+application/sru+xml|sru|z|i
+application/ssdl+xml|ssdl|z|a
+application/ssml+xml|ssml|z|i
+application/swid+xml|swidtag|z|i
+application/tei+xml|tei teicorpus|z|i
+application/thraud+xml|tfi|z|i
+application/timestamped-data|tsd||i
+application/toml|toml|z|i
+application/trig|trig||i
+application/ttml+xml|ttml|z|i
+application/ubjson|ubj||
+application/urc-ressheet+xml|rsheet|z|i
+application/urc-targetdesc+xml|td|z|i
+application/vnd.1000minds.decision-model+xml|1km|z|i
+application/vnd.3gpp.pic-bw-large|plb||i
+application/vnd.3gpp.pic-bw-small|psb||i
+application/vnd.3gpp.pic-bw-var|pvb||i
+application/vnd.3gpp2.tcap|tcap||i
+application/vnd.3m.post-it-notes|pwn||i
+application/vnd.accpac.simply.aso|aso||i
+application/vnd.accpac.simply.imp|imp||i
+application/vnd.acucobol|acu||i
+application/vnd.acucorp|atc acutc||i
+application/vnd.adobe.air-application-installer-package+zip|air||a
+application/vnd.adobe.formscentral.fcdt|fcdt||i
+application/vnd.adobe.fxp|fxp fxpl||i
+application/vnd.adobe.xdp+xml|xdp|z|i
+application/vnd.adobe.xfdf|xfdf||a
+application/vnd.age|age||i
+application/vnd.ahead.space|ahead||i
+application/vnd.airzip.filesecure.azf|azf||i
+application/vnd.airzip.filesecure.azs|azs||i
+application/vnd.amazon.ebook|azw||a
+application/vnd.americandynamics.acc|acc||i
+application/vnd.amiga.ami|ami||i
+application/vnd.android.package-archive|apk||a
+application/vnd.anser-web-certificate-issue-initiation|cii||i
+application/vnd.anser-web-funds-transfer-initiation|fti||a
+application/vnd.antix.game-component|atx||i
+application/vnd.apple.installer+xml|mpkg|z|i
+application/vnd.apple.keynote|key||i
+application/vnd.apple.mpegurl|m3u8||i
+application/vnd.apple.numbers|numbers||i
+application/vnd.apple.pages|pages||i
+application/vnd.apple.pkpass|pkpass||
+application/vnd.aristanetworks.swi|swi||i
+application/vnd.astraea-software.iota|iota||i
+application/vnd.audiograph|aep||i
+application/vnd.autodesk.fbx|fbx||
+application/vnd.balsamiq.bmml+xml|bmml|z|i
+application/vnd.blueice.multipass|mpm||i
+application/vnd.bmi|bmi||i
+application/vnd.businessobjects|rep||i
+application/vnd.chemdraw+xml|cdxml|z|i
+application/vnd.chipnuts.karaoke-mmd|mmd||i
+application/vnd.cinderella|cdy||i
+application/vnd.citationstyles.style+xml|csl|z|i
+application/vnd.claymore|cla||i
+application/vnd.cloanto.rp9|rp9||i
+application/vnd.clonk.c4group|c4g c4d c4f c4p c4u||i
+application/vnd.cluetrust.cartomobile-config|c11amc||i
+application/vnd.cluetrust.cartomobile-config-pkg|c11amz||i
+application/vnd.commonspace|csp||i
+application/vnd.contact.cmsg|cdbcmsg||i
+application/vnd.cosmocaller|cmc||i
+application/vnd.crick.clicker|clkx||i
+application/vnd.crick.clicker.keyboard|clkk||i
+application/vnd.crick.clicker.palette|clkp||i
+application/vnd.crick.clicker.template|clkt||i
+application/vnd.crick.clicker.wordbank|clkw||i
+application/vnd.criticaltools.wbs+xml|wbs|z|i
+application/vnd.ctc-posml|pml||i
+application/vnd.cups-ppd|ppd||i
+application/vnd.curl.car|car||a
+application/vnd.curl.pcurl|pcurl||a
+application/vnd.dart|dart|z|i
+application/vnd.data-vision.rdz|rdz||i
+application/vnd.dbf|dbf||i
+application/vnd.dcmp+xml|dcmp|z|i
+application/vnd.dece.data|uvf uvvf uvd uvvd||i
+application/vnd.dece.ttml+xml|uvt uvvt|z|i
+application/vnd.dece.unspecified|uvx uvvx||i
+application/vnd.dece.zip|uvz uvvz||i
+application/vnd.denovo.fcselayout-link|fe_launch||i
+application/vnd.dna|dna||i
+application/vnd.dolby.mlp|mlp||a
+application/vnd.dpgraph|dpg||i
+application/vnd.dreamfactory|dfac||i
+application/vnd.ds-keypoint|kpxx||a
+application/vnd.dvb.ait|ait||i
+application/vnd.dvb.service|svc||i
+application/vnd.dynageo|geo||i
+application/vnd.ecowin.chart|mag||i
+application/vnd.enliven|nml||i
+application/vnd.epson.esf|esf||i
+application/vnd.epson.msf|msf||i
+application/vnd.epson.quickanime|qam||i
+application/vnd.epson.salt|slt||i
+application/vnd.epson.ssf|ssf||i
+application/vnd.eszigno3+xml|es3 et3|z|i
+application/vnd.ezpix-album|ez2||i
+application/vnd.ezpix-package|ez3||i
+application/vnd.fdf|fdf||a
+application/vnd.fdsn.mseed|mseed||i
+application/vnd.fdsn.seed|seed dataless||i
+application/vnd.flographit|gph||i
+application/vnd.fluxtime.clip|ftc||i
+application/vnd.framemaker|fm frame maker book||i
+application/vnd.frogans.fnc|fnc||a
+application/vnd.frogans.ltf|ltf||a
+application/vnd.fsc.weblaunch|fsc||i
+application/vnd.fujitsu.oasys|oas||i
+application/vnd.fujitsu.oasys2|oa2||i
+application/vnd.fujitsu.oasys3|oa3||i
+application/vnd.fujitsu.oasysgp|fg5||i
+application/vnd.fujitsu.oasysprs|bh2||i
+application/vnd.fujixerox.ddd|ddd||i
+application/vnd.fujixerox.docuworks|xdw||i
+application/vnd.fujixerox.docuworks.binder|xbd||i
+application/vnd.fuzzysheet|fzs||i
+application/vnd.genomatix.tuxedo|txd||i
+application/vnd.geogebra.file|ggb||i
+application/vnd.geogebra.slides|ggs||i
+application/vnd.geogebra.tool|ggt||i
+application/vnd.geometry-explorer|gex gre||i
+application/vnd.geonext|gxt||i
+application/vnd.geoplan|g2w||i
+application/vnd.geospace|g3w||i
+application/vnd.gmx|gmx||i
+application/vnd.google-apps.document|gdoc||
+application/vnd.google-apps.drawing|gdraw||
+application/vnd.google-apps.form|gform||
+application/vnd.google-apps.jam|gjam||
+application/vnd.google-apps.map|gmap||
+application/vnd.google-apps.presentation|gslides||
+application/vnd.google-apps.script|gscript||
+application/vnd.google-apps.site|gsite||
+application/vnd.google-apps.spreadsheet|gsheet||
+application/vnd.google-earth.kml+xml|kml|z|i
+application/vnd.google-earth.kmz|kmz||i
+application/vnd.gov.sk.xmldatacontainer+xml|xdcf|z|i
+application/vnd.grafeq|gqf gqs||i
+application/vnd.groove-account|gac||i
+application/vnd.groove-help|ghf||i
+application/vnd.groove-identity-message|gim||i
+application/vnd.groove-injector|grv||i
+application/vnd.groove-tool-message|gtm||i
+application/vnd.groove-tool-template|tpl||i
+application/vnd.groove-vcard|vcg||i
+application/vnd.hal+xml|hal|z|i
+application/vnd.handheld-entertainment+xml|zmm|z|i
+application/vnd.hbci|hbci||i
+application/vnd.hhe.lesson-player|les||i
+application/vnd.hp-hpgl|hpgl||i
+application/vnd.hp-hpid|hpid||i
+application/vnd.hp-hps|hps||i
+application/vnd.hp-jlyt|jlt||i
+application/vnd.hp-pcl|pcl||i
+application/vnd.hp-pclxl|pclxl||i
+application/vnd.hydrostatix.sof-data|sfd-hdstx||i
+application/vnd.ibm.minipay|mpy||i
+application/vnd.ibm.modcap|afp listafp list3820||a
+application/vnd.ibm.rights-management|irm||i
+application/vnd.ibm.secure-container|sc||i
+application/vnd.iccprofile|icc icm||i
+application/vnd.igloader|igl||i
+application/vnd.immervision-ivp|ivp||i
+application/vnd.immervision-ivu|ivu||i
+application/vnd.insors.igm|igm||i
+application/vnd.intercon.formnet|xpw xpx||i
+application/vnd.intergeo|i2g||i
+application/vnd.intu.qbo|qbo||i
+application/vnd.intu.qfx|qfx||i
+application/vnd.ipunplugged.rcprofile|rcprofile||i
+application/vnd.irepository.package+xml|irp|z|i
+application/vnd.is-xpr|xpr||i
+application/vnd.isac.fcs|fcs||i
+application/vnd.jam|jam||i
+application/vnd.jcp.javame.midlet-rms|rms||i
+application/vnd.jisp|jisp||i
+application/vnd.joost.joda-archive|joda||i
+application/vnd.kahootz|ktz ktr||i
+application/vnd.kde.karbon|karbon||i
+application/vnd.kde.kchart|chrt||i
+application/vnd.kde.kformula|kfo||i
+application/vnd.kde.kivio|flw||i
+application/vnd.kde.kontour|kon||i
+application/vnd.kde.kpresenter|kpr kpt||i
+application/vnd.kde.kspread|ksp||i
+application/vnd.kde.kword|kwd kwt||i
+application/vnd.kenameaapp|htke||i
+application/vnd.kidspiration|kia||i
+application/vnd.kinar|kne knp||i
+application/vnd.koan|skp skd skt skm||i
+application/vnd.kodak-descriptor|sse||i
+application/vnd.las.las+xml|lasxml|z|i
+application/vnd.llamagraphics.life-balance.desktop|lbd||i
+application/vnd.llamagraphics.life-balance.exchange+xml|lbe|z|i
+application/vnd.lotus-1-2-3|123||i
+application/vnd.lotus-approach|apr||i
+application/vnd.lotus-freelance|pre||i
+application/vnd.lotus-notes|nsf||i
+application/vnd.lotus-organizer|org||i
+application/vnd.lotus-screencam|scm||i
+application/vnd.lotus-wordpro|lwp||i
+application/vnd.macports.portpkg|portpkg||i
+application/vnd.mapbox-vector-tile|mvt||i
+application/vnd.mcd|mcd||i
+application/vnd.medcalcdata|mc1||i
+application/vnd.mediastation.cdkey|cdkey||i
+application/vnd.mfer|mwf||i
+application/vnd.mfmp|mfm||i
+application/vnd.micrografx.flo|flo||i
+application/vnd.micrografx.igx|igx||i
+application/vnd.mif|mif||i
+application/vnd.mobius.daf|daf||i
+application/vnd.mobius.dis|dis||i
+application/vnd.mobius.mbk|mbk||i
+application/vnd.mobius.mqy|mqy||i
+application/vnd.mobius.msl|msl||i
+application/vnd.mobius.plc|plc||i
+application/vnd.mobius.txf|txf||i
+application/vnd.mophun.application|mpn||i
+application/vnd.mophun.certificate|mpc||i
+application/vnd.mozilla.xul+xml|xul|z|i
+application/vnd.ms-artgalry|cil||i
+application/vnd.ms-cab-compressed|cab||i
+application/vnd.ms-excel|xls xlm xla xlc xlt xlw||i
+application/vnd.ms-excel.addin.macroenabled.12|xlam||i
+application/vnd.ms-excel.sheet.binary.macroenabled.12|xlsb||i
+application/vnd.ms-excel.sheet.macroenabled.12|xlsm||i
+application/vnd.ms-excel.template.macroenabled.12|xltm||i
+application/vnd.ms-fontobject|eot|z|i
+application/vnd.ms-htmlhelp|chm||i
+application/vnd.ms-ims|ims||i
+application/vnd.ms-lrm|lrm||i
+application/vnd.ms-officetheme|thmx||i
+application/vnd.ms-outlook|msg||
+application/vnd.ms-pki.seccat|cat||a
+application/vnd.ms-pki.stl|stl||a
+application/vnd.ms-powerpoint|ppt pps pot||i
+application/vnd.ms-powerpoint.addin.macroenabled.12|ppam||i
+application/vnd.ms-powerpoint.presentation.macroenabled.12|pptm||i
+application/vnd.ms-powerpoint.slide.macroenabled.12|sldm||i
+application/vnd.ms-powerpoint.slideshow.macroenabled.12|ppsm||i
+application/vnd.ms-powerpoint.template.macroenabled.12|potm||i
+application/vnd.ms-project|mpp mpt||i
+application/vnd.ms-visio.viewer|vdx||
+application/vnd.ms-word.document.macroenabled.12|docm||i
+application/vnd.ms-word.template.macroenabled.12|dotm||i
+application/vnd.ms-works|wps wks wcm wdb||i
+application/vnd.ms-wpl|wpl||i
+application/vnd.ms-xpsdocument|xps||i
+application/vnd.mseq|mseq||i
+application/vnd.musician|mus||i
+application/vnd.muvee.style|msty||i
+application/vnd.mynfc|taglet||i
+application/vnd.nato.bindingdataobject+xml|bdo|z|i
+application/vnd.neurolanguage.nlu|nlu||i
+application/vnd.nitf|ntf nitf||i
+application/vnd.noblenet-directory|nnd||i
+application/vnd.noblenet-sealer|nns||i
+application/vnd.noblenet-web|nnw||i
+application/vnd.nokia.n-gage.ac+xml|ac|z|i
+application/vnd.nokia.n-gage.data|ngdat||i
+application/vnd.nokia.n-gage.symbian.install|n-gage||a
+application/vnd.nokia.radio-preset|rpst||i
+application/vnd.nokia.radio-presets|rpss||i
+application/vnd.novadigm.edm|edm||i
+application/vnd.novadigm.edx|edx||i
+application/vnd.novadigm.ext|ext||i
+application/vnd.oasis.opendocument.chart|odc||i
+application/vnd.oasis.opendocument.chart-template|otc||i
+application/vnd.oasis.opendocument.database|odb||a
+application/vnd.oasis.opendocument.formula|odf||i
+application/vnd.oasis.opendocument.formula-template|odft||i
+application/vnd.oasis.opendocument.graphics|odg||i
+application/vnd.oasis.opendocument.graphics-template|otg||i
+application/vnd.oasis.opendocument.image|odi||i
+application/vnd.oasis.opendocument.image-template|oti||i
+application/vnd.oasis.opendocument.presentation|odp||i
+application/vnd.oasis.opendocument.presentation-template|otp||i
+application/vnd.oasis.opendocument.spreadsheet|ods||i
+application/vnd.oasis.opendocument.spreadsheet-template|ots||i
+application/vnd.oasis.opendocument.text|odt||i
+application/vnd.oasis.opendocument.text-master|odm||i
+application/vnd.oasis.opendocument.text-template|ott||i
+application/vnd.oasis.opendocument.text-web|oth||i
+application/vnd.olpc-sugar|xo||i
+application/vnd.oma.dd2+xml|dd2|z|i
+application/vnd.openblox.game+xml|obgx|z|i
+application/vnd.openofficeorg.extension|oxt||a
+application/vnd.openstreetmap.data+xml|osm|z|i
+application/vnd.openxmlformats-officedocument.presentationml.presentation|pptx||i
+application/vnd.openxmlformats-officedocument.presentationml.slide|sldx||i
+application/vnd.openxmlformats-officedocument.presentationml.slideshow|ppsx||i
+application/vnd.openxmlformats-officedocument.presentationml.template|potx||i
+application/vnd.openxmlformats-officedocument.spreadsheetml.sheet|xlsx||i
+application/vnd.openxmlformats-officedocument.spreadsheetml.template|xltx||i
+application/vnd.openxmlformats-officedocument.wordprocessingml.document|docx||i
+application/vnd.openxmlformats-officedocument.wordprocessingml.template|dotx||i
+application/vnd.osgeo.mapguide.package|mgp||i
+application/vnd.osgi.dp|dp||i
+application/vnd.osgi.subsystem|esa||i
+application/vnd.palm|pdb pqa oprc||i
+application/vnd.pawaafile|paw||i
+application/vnd.pg.format|str||i
+application/vnd.pg.osasli|ei6||i
+application/vnd.picsel|efif||i
+application/vnd.pmi.widget|wg||i
+application/vnd.pocketlearn|plf||i
+application/vnd.powerbuilder6|pbd||i
+application/vnd.previewsystems.box|box||i
+application/vnd.procrate.brushset|brushset||
+application/vnd.procreate.brush|brush||
+application/vnd.procreate.dream|drm||
+application/vnd.proteus.magazine|mgz||i
+application/vnd.publishare-delta-tree|qps||i
+application/vnd.pvi.ptid1|ptid||i
+application/vnd.pwg-xhtml-print+xml|xhtm|z|i
+application/vnd.quark.quarkxpress|qxd qxt qwd qwt qxl qxb||i
+application/vnd.rar|rar||i
+application/vnd.realvnc.bed|bed||i
+application/vnd.recordare.musicxml|mxl||i
+application/vnd.recordare.musicxml+xml|musicxml|z|i
+application/vnd.rig.cryptonote|cryptonote||i
+application/vnd.rim.cod|cod||a
+application/vnd.rn-realmedia|rm||a
+application/vnd.rn-realmedia-vbr|rmvb||a
+application/vnd.route66.link66+xml|link66|z|i
+application/vnd.sailingtracker.track|st||i
+application/vnd.seemail|see||i
+application/vnd.sema|sema||i
+application/vnd.semd|semd||i
+application/vnd.semf|semf||i
+application/vnd.shana.informed.formdata|ifm||i
+application/vnd.shana.informed.formtemplate|itp||i
+application/vnd.shana.informed.interchange|iif||i
+application/vnd.shana.informed.package|ipk||i
+application/vnd.simtech-mindmapper|twd twds||i
+application/vnd.smaf|mmf||i
+application/vnd.smart.teacher|teacher||i
+application/vnd.software602.filler.form+xml|fo|z|i
+application/vnd.solent.sdkm+xml|sdkm sdkd|z|i
+application/vnd.spotfire.dxp|dxp||i
+application/vnd.spotfire.sfs|sfs||i
+application/vnd.stardivision.calc|sdc||a
+application/vnd.stardivision.draw|sda||a
+application/vnd.stardivision.impress|sdd||a
+application/vnd.stardivision.math|smf||a
+application/vnd.stardivision.writer|sdw vor||a
+application/vnd.stardivision.writer-global|sgl||a
+application/vnd.stepmania.package|smzip||i
+application/vnd.stepmania.stepchart|sm||i
+application/vnd.sun.wadl+xml|wadl|z|i
+application/vnd.sun.xml.calc|sxc||a
+application/vnd.sun.xml.calc.template|stc||a
+application/vnd.sun.xml.draw|sxd||a
+application/vnd.sun.xml.draw.template|std||a
+application/vnd.sun.xml.impress|sxi||a
+application/vnd.sun.xml.impress.template|sti||a
+application/vnd.sun.xml.math|sxm||a
+application/vnd.sun.xml.writer|sxw||a
+application/vnd.sun.xml.writer.global|sxg||a
+application/vnd.sun.xml.writer.template|stw||a
+application/vnd.sus-calendar|sus susp||i
+application/vnd.svd|svd||i
+application/vnd.symbian.install|sis sisx||a
+application/vnd.syncml+xml|xsm|z|i
+application/vnd.syncml.dm+wbxml|bdm||i
+application/vnd.syncml.dm+xml|xdm|z|i
+application/vnd.syncml.dmddf+xml|ddf|z|i
+application/vnd.tao.intent-module-archive|tao||i
+application/vnd.tcpdump.pcap|pcap cap dmp||i
+application/vnd.tmobile-livetv|tmo||i
+application/vnd.trid.tpt|tpt||i
+application/vnd.triscape.mxs|mxs||i
+application/vnd.trueapp|tra||i
+application/vnd.ufdl|ufd ufdl||i
+application/vnd.uiq.theme|utz||i
+application/vnd.umajin|umj||i
+application/vnd.unity|unityweb||i
+application/vnd.uoml+xml|uoml uo|z|i
+application/vnd.vcx|vcx||i
+application/vnd.visio|vsd vst vss vsw vsdx vtx||i
+application/vnd.visionary|vis||i
+application/vnd.vsf|vsf||i
+application/vnd.wap.wbxml|wbxml||i
+application/vnd.wap.wmlc|wmlc||i
+application/vnd.wap.wmlscriptc|wmlsc||i
+application/vnd.webturbo|wtb||i
+application/vnd.wolfram.player|nbp||i
+application/vnd.wordperfect|wpd||i
+application/vnd.wqd|wqd||i
+application/vnd.wt.stf|stf||i
+application/vnd.xara|xar||i
+application/vnd.xfdl|xfdl||i
+application/vnd.yamaha.hv-dic|hvd||i
+application/vnd.yamaha.hv-script|hvs||i
+application/vnd.yamaha.hv-voice|hvp||i
+application/vnd.yamaha.openscoreformat|osf||i
+application/vnd.yamaha.openscoreformat.osfpvg+xml|osfpvg|z|i
+application/vnd.yamaha.smaf-audio|saf||i
+application/vnd.yamaha.smaf-phrase|spf||i
+application/vnd.yellowriver-custom-menu|cmp||i
+application/vnd.zul|zir zirz||i
+application/vnd.zzazz.deck+xml|zaz|z|i
+application/voicexml+xml|vxml|z|i
+application/wasm|wasm|z|i
+application/watcherinfo+xml|wif|z|i
+application/widget|wgt||i
+application/winhlp|hlp||a
+application/wsdl+xml|wsdl|z|i
+application/wspolicy+xml|wspolicy|z|i
+application/x-7z-compressed|7z||a
+application/x-abiword|abw||a
+application/x-ace-compressed|ace||a
+application/x-apple-diskimage|dmg||a
+application/x-arj|arj||
+application/x-authorware-bin|aab x32 u32 vox||a
+application/x-authorware-map|aam||a
+application/x-authorware-seg|aas||a
+application/x-bcpio|bcpio||a
+application/x-bdoc|bdoc||
+application/x-bittorrent|torrent||a
+application/x-blender|blend||
+application/x-blorb|blb blorb||a
+application/x-bzip|bz||a
+application/x-bzip2|bz2 boz||a
+application/x-cbr|cbr cba cbt cbz cb7||a
+application/x-cdlink|vcd||a
+application/x-cfs-compressed|cfs||a
+application/x-chat|chat||a
+application/x-chess-pgn|pgn||a
+application/x-chrome-extension|crx||
+application/x-cocoa|cco||n
+application/x-compressed|rar||
+application/x-conference|nsc||a
+application/x-cpio|cpio||a
+application/x-csh|csh||a
+application/x-debian-package|deb udeb||a
+application/x-dgc-compressed|dgc||a
+application/x-director|dir dcr dxr cst cct cxt w3d fgd swa||a
+application/x-doom|wad||a
+application/x-dtbncx+xml|ncx|z|a
+application/x-dtbook+xml|dtb|z|a
+application/x-dtbresource+xml|res|z|a
+application/x-dvi|dvi||a
+application/x-envoy|evy||a
+application/x-eva|eva||a
+application/x-font-bdf|bdf||a
+application/x-font-ghostscript|gsf||a
+application/x-font-linux-psf|psf||a
+application/x-font-pcf|pcf||a
+application/x-font-snf|snf||a
+application/x-font-type1|pfa pfb pfm afm||a
+application/x-freearc|arc||a
+application/x-futuresplash|spl||a
+application/x-gca-compressed|gca||a
+application/x-glulx|ulx||a
+application/x-gnumeric|gnumeric||a
+application/x-gramps-xml|gramps||a
+application/x-gtar|gtar||a
+application/x-hdf|hdf||a
+application/x-httpd-php|php|z|
+application/x-install-instructions|install||a
+application/x-ipynb+json|ipynb|z|
+application/x-iso9660-image|iso||a
+application/x-iwork-keynote-sffkey|key||
+application/x-iwork-numbers-sffnumbers|numbers||
+application/x-iwork-pages-sffpages|pages||
+application/x-java-archive-diff|jardiff||n
+application/x-java-jnlp-file|jnlp||a
+application/x-keepass2|kdbx||
+application/x-latex|latex||a
+application/x-lua-bytecode|luac||
+application/x-lzh-compressed|lzh lha||a
+application/x-makeself|run||n
+application/x-mie|mie||a
+application/x-mobipocket-ebook|prc mobi||a
+application/x-ms-application|application||a
+application/x-ms-shortcut|lnk||a
+application/x-ms-wmd|wmd||a
+application/x-ms-wmz|wmz||a
+application/x-ms-xbap|xbap||a
+application/x-msaccess|mdb||a
+application/x-msbinder|obd||a
+application/x-mscardfile|crd||a
+application/x-msclip|clp||a
+application/x-msdos-program|exe||
+application/x-msdownload|exe dll com bat msi||a
+application/x-msmediaview|mvb m13 m14||a
+application/x-msmetafile|wmf wmz emf emz||a
+application/x-msmoney|mny||a
+application/x-mspublisher|pub||a
+application/x-msschedule|scd||a
+application/x-msterminal|trm||a
+application/x-mswrite|wri||a
+application/x-netcdf|nc cdf||a
+application/x-ns-proxy-autoconfig|pac|z|
+application/x-nzb|nzb||a
+application/x-perl|pl pm||n
+application/x-pilot|prc pdb||n
+application/x-pkcs12|p12 pfx||a
+application/x-pkcs7-certificates|p7b spc||a
+application/x-pkcs7-certreqresp|p7r||a
+application/x-rar-compressed|rar||a
+application/x-redhat-package-manager|rpm||n
+application/x-research-info-systems|ris||a
+application/x-sea|sea||n
+application/x-sh|sh|z|a
+application/x-shar|shar||a
+application/x-shockwave-flash|swf||a
+application/x-silverlight-app|xap||a
+application/x-sql|sql||a
+application/x-stuffit|sit||a
+application/x-stuffitx|sitx||a
+application/x-subrip|srt||a
+application/x-sv4cpio|sv4cpio||a
+application/x-sv4crc|sv4crc||a
+application/x-t3vm-image|t3||a
+application/x-tads|gam||a
+application/x-tar|tar|z|a
+application/x-tcl|tcl tk||a
+application/x-tex|tex||a
+application/x-tex-tfm|tfm||a
+application/x-texinfo|texinfo texi||a
+application/x-tgif|obj||a
+application/x-ustar|ustar||a
+application/x-virtualbox-hdd|hdd|z|
+application/x-virtualbox-ova|ova|z|
+application/x-virtualbox-ovf|ovf|z|
+application/x-virtualbox-vbox|vbox|z|
+application/x-virtualbox-vbox-extpack|vbox-extpack||
+application/x-virtualbox-vdi|vdi|z|
+application/x-virtualbox-vhd|vhd|z|
+application/x-virtualbox-vmdk|vmdk|z|
+application/x-wais-source|src||a
+application/x-web-app-manifest+json|webapp|z|
+application/x-x509-ca-cert|der crt pem||i
+application/x-xfig|fig||a
+application/x-xliff+xml|xlf|z|a
+application/x-xpinstall|xpi||a
+application/x-xz|xz||a
+application/x-zip-compressed|zip||
+application/x-zmachine|z1 z2 z3 z4 z5 z6 z7 z8||a
+application/xaml+xml|xaml|z|a
+application/xcap-att+xml|xav|z|i
+application/xcap-caps+xml|xca|z|i
+application/xcap-diff+xml|xdf|z|i
+application/xcap-el+xml|xel|z|i
+application/xcap-ns+xml|xns|z|i
+application/xenc+xml|xenc|z|i
+application/xfdf|xfdf||i
+application/xhtml+xml|xhtml xht|z|i
+application/xliff+xml|xlf|z|i
+application/xml|xml xsl xsd rng|z|i
+application/xml-dtd|dtd|z|i
+application/xop+xml|xop|z|i
+application/xproc+xml|xpl|z|a
+application/xslt+xml|xsl xslt|z|i
+application/xspf+xml|xspf|z|a
+application/xv+xml|mxml xhvml xvml xvm|z|i
+application/yang|yang||i
+application/yin+xml|yin|z|i
+application/zip|zip||i
+application/zip+dotlottie|lottie||
+audio/3gpp|3gpp||i
+audio/aac|adts aac||i
+audio/adpcm|adp||a
+audio/amr|amr||i
+audio/basic|au snd||i
+audio/midi|mid midi kar rmi||a
+audio/mobile-xmf|mxmf||i
+audio/mp3|mp3||
+audio/mp4|m4a mp4a m4b||i
+audio/mpeg|mpga mp2 mp2a mp3 m2a m3a||i
+audio/ogg|oga ogg spx opus||i
+audio/s3m|s3m||a
+audio/silk|sil||a
+audio/vnd.dece.audio|uva uvva||i
+audio/vnd.digital-winds|eol||i
+audio/vnd.dra|dra||i
+audio/vnd.dts|dts||i
+audio/vnd.dts.hd|dtshd||i
+audio/vnd.lucent.voice|lvp||i
+audio/vnd.ms-playready.media.pya|pya||i
+audio/vnd.nuera.ecelp4800|ecelp4800||i
+audio/vnd.nuera.ecelp7470|ecelp7470||i
+audio/vnd.nuera.ecelp9600|ecelp9600||i
+audio/vnd.rip|rip||i
+audio/wav|wav||
+audio/wave|wav||
+audio/webm|weba||a
+audio/x-aac|aac||a
+audio/x-aiff|aif aiff aifc||a
+audio/x-caf|caf||a
+audio/x-flac|flac||a
+audio/x-m4a|m4a||n
+audio/x-matroska|mka||a
+audio/x-mpegurl|m3u||a
+audio/x-ms-wax|wax||a
+audio/x-ms-wma|wma||a
+audio/x-pn-realaudio|ram ra||a
+audio/x-pn-realaudio-plugin|rmp||a
+audio/x-realaudio|ra||n
+audio/x-wav|wav||a
+audio/xm|xm||a
+chemical/x-cdx|cdx||a
+chemical/x-cif|cif||a
+chemical/x-cmdf|cmdf||a
+chemical/x-cml|cml||a
+chemical/x-csml|csml||a
+chemical/x-xyz|xyz||a
+font/collection|ttc||i
+font/otf|otf|z|i
+font/ttf|ttf|z|i
+font/woff|woff||i
+font/woff2|woff2||i
+image/aces|exr||i
+image/apng|apng||i
+image/avci|avci||i
+image/avcs|avcs||i
+image/avif|avif||i
+image/bmp|bmp dib|z|i
+image/cgm|cgm||i
+image/dicom-rle|drle||i
+image/dpx|dpx||i
+image/emf|emf||i
+image/fits|fits||i
+image/g3fax|g3||i
+image/gif|gif||i
+image/heic|heic||i
+image/heic-sequence|heics||i
+image/heif|heif||i
+image/heif-sequence|heifs||i
+image/hej2k|hej2||i
+image/ief|ief||i
+image/jaii|jaii||i
+image/jais|jais||i
+image/jls|jls||i
+image/jp2|jp2 jpg2||i
+image/jpeg|jpg jpeg jpe||i
+image/jph|jph||i
+image/jphc|jhc||i
+image/jpm|jpm jpgm||i
+image/jpx|jpx jpf||i
+image/jxl|jxl||i
+image/jxr|jxr||i
+image/jxra|jxra||i
+image/jxrs|jxrs||i
+image/jxs|jxs||i
+image/jxsc|jxsc||i
+image/jxsi|jxsi||i
+image/jxss|jxss||i
+image/ktx|ktx||i
+image/ktx2|ktx2||i
+image/pjpeg|jfif||
+image/png|png||i
+image/prs.btif|btif btf||i
+image/prs.pti|pti||i
+image/sgi|sgi||a
+image/svg+xml|svg svgz|z|i
+image/t38|t38||i
+image/tiff|tif tiff||i
+image/tiff-fx|tfx||i
+image/vnd.adobe.photoshop|psd|z|i
+image/vnd.airzip.accelerator.azv|azv||i
+image/vnd.dece.graphic|uvi uvvi uvg uvvg||i
+image/vnd.djvu|djvu djv||i
+image/vnd.dvb.subtitle|sub||i
+image/vnd.dwg|dwg||i
+image/vnd.dxf|dxf||i
+image/vnd.fastbidsheet|fbs||i
+image/vnd.fpx|fpx||i
+image/vnd.fst|fst||i
+image/vnd.fujixerox.edmics-mmr|mmr||i
+image/vnd.fujixerox.edmics-rlc|rlc||i
+image/vnd.microsoft.icon|ico|z|i
+image/vnd.ms-dds|dds|z|
+image/vnd.ms-modi|mdi||i
+image/vnd.ms-photo|wdp||a
+image/vnd.net-fpx|npx||i
+image/vnd.pco.b16|b16||i
+image/vnd.tencent.tap|tap||i
+image/vnd.valve.source.texture|vtf||i
+image/vnd.wap.wbmp|wbmp||i
+image/vnd.xiff|xif||i
+image/vnd.zbrush.pcx|pcx||i
+image/webp|webp||i
+image/wmf|wmf||i
+image/x-3ds|3ds||a
+image/x-adobe-dng|dng||
+image/x-cmu-raster|ras||a
+image/x-cmx|cmx||a
+image/x-freehand|fh fhc fh4 fh5 fh7||a
+image/x-icon|ico|z|a
+image/x-jng|jng||n
+image/x-mrsid-image|sid||a
+image/x-ms-bmp|bmp|z|n
+image/x-pcx|pcx||a
+image/x-pict|pic pct||a
+image/x-portable-anymap|pnm||a
+image/x-portable-bitmap|pbm||a
+image/x-portable-graymap|pgm||a
+image/x-portable-pixmap|ppm||a
+image/x-rgb|rgb||a
+image/x-tga|tga||a
+image/x-xbitmap|xbm||a
+image/x-xpixmap|xpm||a
+image/x-xwindowdump|xwd||a
+message/disposition-notification|disposition-notification||i
+message/global|u8msg||i
+message/global-delivery-status|u8dsn||i
+message/global-disposition-notification|u8mdn||i
+message/global-headers|u8hdr||i
+message/rfc822|eml mime mht mhtml|z|i
+message/vnd.wfa.wsc|wsc||i
+model/3mf|3mf||i
+model/gltf+json|gltf|z|i
+model/gltf-binary|glb|z|i
+model/iges|igs iges||i
+model/jt|jt||i
+model/mesh|msh mesh silo||i
+model/mtl|mtl||i
+model/obj|obj||i
+model/prc|prc||i
+model/step|step stp stpnc p21 210||i
+model/step+xml|stpx|z|i
+model/step+zip|stpz||i
+model/step-xml+zip|stpxz||i
+model/stl|stl||i
+model/u3d|u3d||i
+model/vnd.bary|bary||i
+model/vnd.cld|cld||i
+model/vnd.collada+xml|dae|z|i
+model/vnd.dwf|dwf||i
+model/vnd.gdl|gdl||i
+model/vnd.gtw|gtw||i
+model/vnd.mts|mts||i
+model/vnd.opengex|ogex||i
+model/vnd.parasolid.transmit.binary|x_b||i
+model/vnd.parasolid.transmit.text|x_t||i
+model/vnd.pytha.pyox|pyo pyox||i
+model/vnd.sap.vds|vds||i
+model/vnd.usda|usda||i
+model/vnd.usdz+zip|usdz||i
+model/vnd.valve.source.compiled-map|bsp||i
+model/vnd.vtu|vtu||i
+model/vrml|wrl vrml||i
+model/x3d+binary|x3db x3dbz||a
+model/x3d+fastinfoset|x3db||i
+model/x3d+vrml|x3dv x3dvz||a
+model/x3d+xml|x3d x3dz|z|i
+model/x3d-vrml|x3dv||i
+text/cache-manifest|appcache manifest|z|i
+text/calendar|ics ifb||i
+text/coffeescript|coffee litcoffee||
+text/css|css|z|i
+text/csv|csv|z|i
+text/html|html htm shtml|z|i
+text/jade|jade||
+text/javascript|js mjs|z|i
+text/jsx|jsx|z|
+text/less|less|z|
+text/markdown|md markdown|z|i
+text/mathml|mml||n
+text/mdx|mdx|z|
+text/n3|n3|z|i
+text/plain|txt text conf def list log in ini|z|i
+text/prs.lines.tag|dsc||i
+text/richtext|rtx|z|i
+text/rtf|rtf|z|i
+text/sgml|sgml sgm||i
+text/shex|shex||i
+text/slim|slim slm||
+text/spdx|spdx||i
+text/stylus|stylus styl||
+text/tab-separated-values|tsv|z|i
+text/troff|t tr roff man me ms||i
+text/turtle|ttl||i
+text/uri-list|uri uris urls|z|i
+text/vcard|vcard|z|i
+text/vnd.curl|curl||i
+text/vnd.curl.dcurl|dcurl||a
+text/vnd.curl.mcurl|mcurl||a
+text/vnd.curl.scurl|scurl||a
+text/vnd.dvb.subtitle|sub||i
+text/vnd.familysearch.gedcom|ged||i
+text/vnd.fly|fly||i
+text/vnd.fmi.flexstor|flx||i
+text/vnd.graphviz|gv||i
+text/vnd.in3d.3dml|3dml||i
+text/vnd.in3d.spot|spot||i
+text/vnd.sun.j2me.app-descriptor|jad||i
+text/vnd.wap.wml|wml||i
+text/vnd.wap.wmlscript|wmls||i
+text/vtt|vtt|z|i
+text/wgsl|wgsl||i
+text/x-asm|s asm||a
+text/x-c|c cc cxx cpp h hh dic||a
+text/x-component|htc||n
+text/x-fortran|f for f77 f90||a
+text/x-handlebars-template|hbs||
+text/x-java-source|java||a
+text/x-lua|lua||
+text/x-markdown|mkd|z|
+text/x-nfo|nfo||a
+text/x-opml|opml||a
+text/x-org|org|z|
+text/x-pascal|p pas||a
+text/x-processing|pde|z|
+text/x-sass|sass||
+text/x-scss|scss||
+text/x-setext|etx||a
+text/x-sfv|sfv||a
+text/x-suse-ymp|ymp|z|
+text/x-uuencode|uu||a
+text/x-vcalendar|vcs||a
+text/x-vcard|vcf||a
+text/xml|xml|z|i
+text/yaml|yaml yml|z|
+video/3gpp|3gp 3gpp||i
+video/3gpp2|3g2||i
+video/h261|h261||i
+video/h263|h263||i
+video/h264|h264||i
+video/iso.segment|m4s||i
+video/jpeg|jpgv||i
+video/jpm|jpm jpgm||a
+video/mj2|mj2 mjp2||i
+video/mp2t|ts m2t m2ts mts||i
+video/mp4|mp4 mp4v mpg4||i
+video/mpeg|mpeg mpg mpe m1v m2v||i
+video/ogg|ogv||i
+video/quicktime|qt mov||i
+video/vnd.dece.hd|uvh uvvh||i
+video/vnd.dece.mobile|uvm uvvm||i
+video/vnd.dece.pd|uvp uvvp||i
+video/vnd.dece.sd|uvs uvvs||i
+video/vnd.dece.video|uvv uvvv||i
+video/vnd.dvb.file|dvb||i
+video/vnd.fvt|fvt||i
+video/vnd.mpegurl|mxu m4u||i
+video/vnd.ms-playready.media.pyv|pyv||i
+video/vnd.uvvu.mp4|uvu uvvu||i
+video/vnd.vivo|viv||i
+video/webm|webm||a
+video/x-f4v|f4v||a
+video/x-fli|fli||a
+video/x-flv|flv||a
+video/x-m4v|m4v||a
+video/x-matroska|mkv mk3d mks||a
+video/x-mng|mng||a
+video/x-ms-asf|asf asx||a
+video/x-ms-vob|vob||a
+video/x-ms-wm|wm||a
+video/x-ms-wmv|wmv||a
+video/x-ms-wmx|wmx||a
+video/x-ms-wvx|wvx||a
+video/x-msvideo|avi||a
+video/x-sgi-movie|movie||a
+video/x-smv|smv||a
+x-conference/x-cooltalk|ice||a
