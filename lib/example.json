@@ -1,0 +1,1 @@
+{"name":"Saltline","kind":"Sailing school","open":true,"boats":[{"id":1,"name":"Kestrel","seats":4,"length":7.2},{"id":2,"name":"Tern","seats":4,"length":7.2},{"id":3,"name":"Gannet","seats":6,"length":9.5}],"next":{"date":"2027-06-14","places":3,"wind":null},"links":{"book":"https://example.com/book"}}
