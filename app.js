@@ -135,7 +135,10 @@ function received(f,all){if(all?.length>1&&$('.tool')?.acceptAll){$('.tool').acc
   $$('.hov',sh).forEach(glide);sh.classList.add('an');$$('dialog[open]').forEach(d=>d.close());sh.showModal()}
 let depth=0;const over=$('#over'),hasFile=e=>[...(e.dataTransfer?.types||[])].includes('Files');
 addEventListener('dragenter',e=>{if(hasFile(e)){depth++;over.classList.add('on')}});addEventListener('dragleave',e=>{if(hasFile(e)&&--depth<=0){depth=0;over.classList.remove('on')}});addEventListener('dragover',e=>hasFile(e)&&e.preventDefault());
-addEventListener('drop',e=>{if(!hasFile(e))return;e.preventDefault();depth=0;over.classList.remove('on');const f=[...e.dataTransfer.files];f[0]&&received(f[0],f)});
+addEventListener('drop',e=>{if(!hasFile(e))return;e.preventDefault();depth=0;over.classList.remove('on');const f=[...e.dataTransfer.files],en=[...e.dataTransfer.items||[]].map(i=>i.webkitGetAsEntry?.()).filter(Boolean);
+  // a dropped folder: read everything in it, and remember where each file was
+  if(en.some(x=>x.isDirectory)&&$('.tool')?.folders){const out=[],go=async(x,p)=>{if(out.length>50000)return;if(x.isFile){const q=await new Promise((a,b)=>x.file(a,b)).catch(()=>null);if(q){q.path=p+x.name;out.push(q)}return}const r=x.createReader();for(;;){const b=await new Promise((a,c)=>r.readEntries(a,c)).catch(()=>[]);if(!b.length)break;for(const y of b)await go(y,p+x.name+'/')}};(async()=>{for(const x of en)await go(x,'');$('.tool').folders(out)})();return}
+  f[0]&&received(f[0],f)});
 addEventListener('paste',e=>{const f=e.clipboardData?.files?.[0];if(f){e.preventDefault();received(f)}});
 
 document.addEventListener('click',e=>{const t=e.target,a=t.closest('a[data-t]'),f=t.closest('[data-fav]'),d=t.closest('[data-demo]');
