@@ -420,3 +420,4 @@ button.kbig{display:grid;gap:4px;width:calc(100% + 24px);text-align:left;margin:
 @media(max-width:760px){.my-w{grid-template-columns:1fr 1fr 34px!important;padding-bottom:14px;border-bottom:1px solid var(--line)}.my-w.hd{display:none}.my-w>*{grid-column:auto}.my-w .ib{grid-column:3;grid-row:1}.my-w output{padding-left:0}.my-top .kf{width:calc(50% - 8px)}.my-2{grid-template-columns:minmax(0,1fr)}}
 .my-f .mi .inp{text-align:right}
 .my-s p{border:0;padding:5px 0}@media(max-width:760px){.my-w{border:0;padding-bottom:18px}.my-w .mi[data-l]{position:relative;height:58px;padding-top:18px}.my-w .mi[data-l]::before{content:attr(data-l);position:absolute;left:12px;top:6px;font-size:12px;line-height:16px;color:var(--mut)}}
+@media(max-width:760px){.my-w[style*="1.5fr"] output{grid-column:1/-1}.my-w[style*="1.5fr"] output small{display:inline;margin-left:8px}}
