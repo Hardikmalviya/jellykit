@@ -85,5 +85,6 @@ const KT=(()=>{
   // A searchable reference table
   const T=(slug,desc,heads,rows)=>K(slug,desc,[L('Search','',{ph:`Search ${rows.length} entries`})],s=>{const k=s.trim().toLowerCase(),r=rows.filter(x=>x.join(' ').toLowerCase().includes(k)),hi=c=>{c=String(c);if(!k)return esc(c);const i=c.toLowerCase().indexOf(k);return i<0?esc(c):esc(c.slice(0,i))+'<mark>'+esc(c.slice(i,i+k.length))+'</mark>'+esc(c.slice(i+k.length))};if(!r.length)throw hint('Nothing matches that search.');return{html:`<div class="kscroll"><table class="ktab"><thead><tr>${heads.map(h=>`<th>${h}</th>`).join('')}</tr></thead><tbody>${r.map(x=>`<tr>${x.map((c,i)=>i?`<td>${hi(c)}</td>`:`<td><button class="kcode" type="button" title="Copy">${hi(c)}</button></td>`).join('')}</tr>`).join('')}</tbody></table></div>`,after:o=>$$('.kcode',o).forEach(b=>b.onclick=()=>copy(b.textContent))}},{top:true});
   const table=(h,rows)=>`<div class="kscroll"><table class="ktab"><thead><tr>${h.map(x=>`<th>${esc(x)}</th>`).join('')}</tr></thead><tbody>${rows.map(r=>`<tr>${r.map(x=>`<td>${esc(x)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
-  return{A,N,L,S,B,D,R,C,F,K,T,n,m,lib,hint,table};
+  const zip=async(files,name)=>{await lib('fflate');const o={};for(const[k,b]of files){let q=k,i=2;while(o[q])q=k.replace(/(\.\w+)?$/,`-${i++}$1`);o[q]=new Uint8Array(await b.arrayBuffer())}return{blob:new Blob([fflate.zipSync(o,{level:6})],{type:'application/zip'}),name,info:Object.keys(o).length+' files'}};
+  return{A,N,L,S,B,D,R,C,F,K,T,n,m,lib,hint,table,zip};
 })();

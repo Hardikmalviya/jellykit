@@ -16,7 +16,7 @@ async function save(blob,name){
     try{await d.save({filename:name,data:blob});toast('Saved '+name)}catch(e){if(e?.code!=='declined')toast(e?.code==='rate_limited'?'One download at a time. Try again in a moment':'That file could not be saved here')}return}
   const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5e3);toast('Saved '+name)}
 const rand=n=>{const a=new Uint32Array(1),lim=Math.floor(2**32/n)*n;do crypto.getRandomValues(a);while(a[0]>=lim);return a[0]%n};
-const range=(id,label,min,max,val,suf='')=>`<label class="fl"><span>${label}<output>${val}${suf}</output></span><input class="rg" type="range" id="${id}" min="${min}" max="${max}" value="${val}" data-suf="${suf}" style="--v:${(val-min)/(max-min)*100}%"></label>`;
+const range=(id,label,min,max,val,suf='')=>`<label class="fl"><span>${label}<output>${val}${suf}</output></span><input class="rg" type="range" id="${id}" aria-label="${esc(label)}" min="${min}" max="${max}" value="${val}" data-suf="${suf}" style="--v:${(val-min)/(max-min)*100}%"></label>`;
 const tickRange=r=>{r.style.setProperty('--v',(r.value-r.min)/(r.max-r.min)*100+'%');r.previousElementSibling.querySelector('output').textContent=r.value+r.dataset.suf};
 const seg=(name,opts,val)=>`<div class="seg" role="radiogroup" aria-label="${name}">${opts.map(([v,l])=>`<label><input type="radio" name="${name}" value="${v}"${v===val?' checked':''}><span>${l}</span></label>`).join('')}</div>`;
 let pending=null,sampleP=null,uid=0;

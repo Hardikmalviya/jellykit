@@ -1,5 +1,4 @@
 // Full-size versions of the most used tools. Loaded after the simple ones, so these win.
-const MINI=Object.fromEntries(DEMO.map(k=>[k,MOUNT[k]]));
 {const{hint,lib}=KT,T_={'image/jpeg':['JPEG','jpg'],'image/webp':['WebP','webp'],'image/avif':['AVIF','avif'],'image/png':['PNG','png']};
 // Workers are shared by every image tool and started only when one opens
 const pool=(()=>{let ws=null,seq=0,dead=false;const wait=new Map(),q=[];
