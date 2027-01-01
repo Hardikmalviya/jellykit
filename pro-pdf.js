@@ -69,6 +69,7 @@ reg('pdf-rotate','Turn one page, a few, or all of them.',{mode:'edit'});
 reg('pdf-duplicate','Copy pages inside a PDF.',{mode:'edit'});
 reg('pdf-reverse','Put the last page first.',{mode:'edit',start:p=>p.reverse()});
 reg('pdf-organizer','Move, turn, copy and remove pages in one place.',{mode:'edit'});
+reg('pdf-studio','See every page. Move, turn, copy, remove and join PDFs.',{mode:'edit'});
 reg('pdf-to-jpg','Every page as a JPG, or only the ones you pick.',{mode:'image',type:'image/jpeg',fixed:true});
 reg('pdf-to-png','Every page as a PNG, or only the ones you pick.',{mode:'image',type:'image/png',fixed:true});
 reg('pdf-to-webp','Every page as a WebP, or only the ones you pick.',{mode:'image',type:'image/webp',fixed:true});
