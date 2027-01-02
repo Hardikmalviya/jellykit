@@ -1001,3 +1001,4 @@ button.kbig{display:grid;gap:4px;width:calc(100% + 24px);text-align:left;margin:
 .phx-o{margin-top:14px}.phx-a{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding:2px}.phx-a .btn{flex:none}.phx-a [aria-pressed=true],.fzb [aria-pressed=true]{background:var(--pri);color:var(--onpri)}.phx-l{display:flex;align-items:flex-end;gap:12px;margin-top:12px}.phx-l .fl{flex:1;margin:0}.phx-o:not([hidden])+.fzb,.phx-o:not([hidden])~.fzl{display:none}
 @media(max-width:560px){.phx-l{flex-wrap:wrap}.phx-l .fl{flex-basis:100%}.phx-l .btn{flex:1}}
 .stq{margin-top:0;align-self:center}.bgs .oww{display:grid;place-items:center;background:var(--fill2)}.bgs .oww .ic{width:15px;height:15px}
+.ppz{display:block;max-width:150px;max-height:44px;margin:0 0 24px}.ppq{display:flex;align-items:center;gap:14px;margin:14px 0 6px}.ppq svg{width:88px;height:88px;flex:none}.ppg{display:flex;gap:8px;flex-wrap:wrap}
