@@ -990,3 +990,4 @@ button.kbig{display:grid;gap:4px;width:calc(100% + 24px);text-align:left;margin:
 .hg-l span{white-space:nowrap}
 .tool input[type=number]{appearance:textfield;-moz-appearance:textfield}.tool input[type=number]::-webkit-inner-spin-button,.tool input[type=number]::-webkit-outer-spin-button{-webkit-appearance:none;margin:0}
 .pe .pen_{min-height:22px;display:block}
+.hint_{position:fixed;inset:auto;margin:0;border:0;padding:5px 10px;max-width:260px;width:max-content;box-sizing:border-box;background:#111;color:#fff;border-radius:8px;font-size:13px;line-height:19px;font-weight:450;letter-spacing:0;text-align:center;text-wrap:balance;overflow:hidden;overflow-wrap:anywhere;pointer-events:none;opacity:0;transform:translateY(2px);transition:opacity .12s ease-out,transform .12s ease-out}.hint_.on{opacity:1;transform:none}@media(prefers-reduced-motion:reduce){.hint_{transition:none;transform:none}}
